@@ -43,8 +43,41 @@
   background-size: 20px 20px;
 }
 
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
 * {
   font-family: IBMPlexSans, sans;
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+a,
+button {
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #4a54f4;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+input,
+textarea {
+  transition: border-color 0.2s ease;
+}
+
+::selection {
+  background: #4a54f4;
+  color: #ffffff;
 }
 
 h1,h2,h3,h4,h5,h6 {
@@ -68,10 +101,12 @@ h1,h2,h3,h4,h5,h6 {
   justify-content: center;
   flex-direction: column;
   text-align: center;
-  transition: transform 0.5s ease;
+  box-shadow: 0 10px 20px -8px rgba(30, 41, 59, 0.25);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
 }
 .tile-hover, .tile:hover {
   background: linear-gradient(135deg, #6b7280, #4a4e54) !important;
+  box-shadow: 0 20px 30px -8px rgba(30, 41, 59, 0.4);
   transform: scale(1.1);
 }
 .tile p {
