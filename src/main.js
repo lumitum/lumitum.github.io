@@ -5,8 +5,8 @@ const handleFormSubmit = (e) => {
   e.preventDefault();
 
   // Get the form values
-  const title = $("#title").val().trim();
-  const message = $("#message").val().trim();
+  const title = document.getElementById("title").value.trim();
+  const message = document.getElementById("message").value.trim();
   const queryParams = [];
 
   // Format values to mailto parameters
@@ -34,15 +34,17 @@ const handleFormSubmit = (e) => {
 const walkthroughAnimation = (tiles, index, prevTimer) => {
   if (index > -1) {
     clearTimeout(prevTimer);
-    tiles.removeClass('tile-hover');
-    tiles.eq(index).addClass('tile-hover');
+    tiles.forEach((tile) => tile.classList.remove('tile-hover'));
+    tiles[index].classList.add('tile-hover');
   }
   index = (index + 1) % tiles.length;
   let timer = setTimeout(() => walkthroughAnimation(tiles, index, timer), 2000);
-  
-  tiles.on('mouseover', () => {
-    tiles.removeClass('tile-hover');
-    clearTimeout(timer);
+
+  tiles.forEach((tile) => {
+    tile.addEventListener('mouseover', () => {
+      tiles.forEach((t) => t.classList.remove('tile-hover'));
+      clearTimeout(timer);
+    });
   });
 };
 
@@ -51,25 +53,25 @@ const walkthroughAnimation = (tiles, index, prevTimer) => {
 /**************************************************/
 const onReady = () => {
   // Automatically update the year in footer
-  $("#page-footer #footer-year").text(new Date().getFullYear());
+  document.querySelector("#page-footer #footer-year").textContent = new Date().getFullYear();
 
   // Add mailto anchors to prevent spambots
-  $("#mailtoAddress").html('<a class="hover:text-blue-600 hover:underline" href="mailto:'
-    +atob('anVra2EucGFqYXJpbmVuQGx1bWl0dW0uY29t')+'">'+atob('anVra2EucGFqYXJpbmVuQGx1bWl0dW0uY29t')+'</a>');
+  document.getElementById("mailtoAddress").innerHTML = '<a class="hover:text-blue-600 hover:underline" href="mailto:'
+    +atob('anVra2EucGFqYXJpbmVuQGx1bWl0dW0uY29t')+'">'+atob('anVra2EucGFqYXJpbmVuQGx1bWl0dW0uY29t')+'</a>';
 
   // Add phone numbers to prevent crawlers
-  $("#phoneNumber").html('<a class="hover:text-blue-600 hover:underline" href="tel:'
-    +atob('MDQwNzUyNjI2Mw==')+'">Puh. '+atob('MDQwNzUyNjI2Mw==')+'</a>');
+  document.getElementById("phoneNumber").innerHTML = '<a class="hover:text-blue-600 hover:underline" href="tel:'
+    +atob('MDQwNzUyNjI2Mw==')+'">Puh. '+atob('MDQwNzUyNjI2Mw==')+'</a>';
 
   // Handle form submit button
-  $("#contact-form").on("submit", (e) => handleFormSubmit(e));
+  document.getElementById("contact-form").addEventListener("submit", (e) => handleFormSubmit(e));
 
   // Initiate tiles walk through animation
-  walkthroughAnimation($(".tile"), -1);
+  walkthroughAnimation(Array.from(document.querySelectorAll(".tile")), -1);
 
   // Google Analytics consent banner
-  $("#cookie-accept").on("click", () => {
-    $("#cookie-banner").addClass("hidden");
+  document.getElementById("cookie-accept").addEventListener("click", () => {
+    document.getElementById("cookie-banner").classList.add("hidden");
     const script = document.createElement('script');
     script.async = true;
     script.src = "https://www.googletagmanager.com/gtag/js?id=G-QKVBSJPNM2";
@@ -82,8 +84,8 @@ const onReady = () => {
       gtag('config', 'G-QKVBSJPNM2');
     };
   });
-  $("#cookie-decline").on("click", () => {
-    $("#cookie-banner").addClass("hidden");
+  document.getElementById("cookie-decline").addEventListener("click", () => {
+    document.getElementById("cookie-banner").classList.add("hidden");
   });
 
   // Say hello to developer
@@ -93,4 +95,8 @@ const onReady = () => {
 /**************************************************/
 /* Initially call the onReady handler */
 /**************************************************/
-$(onReady);
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", onReady);
+} else {
+  onReady();
+}
