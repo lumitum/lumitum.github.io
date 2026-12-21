@@ -29,26 +29,6 @@ const handleFormSubmit = (e) => {
 
 
 /**************************************************/
-/* Animation to walk through the tiles when idleing */
-/**************************************************/
-const walkthroughAnimation = (tiles, index, prevTimer) => {
-  if (index > -1) {
-    clearTimeout(prevTimer);
-    tiles.forEach((tile) => tile.classList.remove('tile-hover'));
-    tiles[index].classList.add('tile-hover');
-  }
-  index = (index + 1) % tiles.length;
-  let timer = setTimeout(() => walkthroughAnimation(tiles, index, timer), 2000);
-
-  tiles.forEach((tile) => {
-    tile.addEventListener('mouseover', () => {
-      tiles.forEach((t) => t.classList.remove('tile-hover'));
-      clearTimeout(timer);
-    });
-  });
-};
-
-/**************************************************/
 /* Document ready handler */
 /**************************************************/
 const onReady = () => {
@@ -56,18 +36,15 @@ const onReady = () => {
   document.querySelector("#page-footer #footer-year").textContent = new Date().getFullYear();
 
   // Add mailto anchors to prevent spambots
-  document.getElementById("mailtoAddress").innerHTML = '<a class="hover:text-blue-600 hover:underline" href="mailto:'
+  document.getElementById("mailtoAddress").innerHTML = '<a class="hover:text-white" href="mailto:'
     +atob('anVra2EucGFqYXJpbmVuQGx1bWl0dW0uY29t')+'">'+atob('anVra2EucGFqYXJpbmVuQGx1bWl0dW0uY29t')+'</a>';
 
   // Add phone numbers to prevent crawlers
-  document.getElementById("phoneNumber").innerHTML = '<a class="hover:text-blue-600 hover:underline" href="tel:'
+  document.getElementById("phoneNumber").innerHTML = '<a class="hover:text-white" href="tel:'
     +atob('MDQwNzUyNjI2Mw==')+'">Puh. '+atob('MDQwNzUyNjI2Mw==')+'</a>';
 
   // Handle form submit button
   document.getElementById("contact-form").addEventListener("submit", (e) => handleFormSubmit(e));
-
-  // Initiate tiles walk through animation
-  walkthroughAnimation(Array.from(document.querySelectorAll(".tile")), -1);
 
   // Google Analytics consent banner
   document.getElementById("cookie-accept").addEventListener("click", () => {
