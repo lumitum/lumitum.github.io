@@ -14,97 +14,97 @@
     <link rel="stylesheet" href="./src/main.css?v=8" type="text/css" />
     <script defer src="./src/main.js?v=5" type="text/javascript"></script>
   </head>
-  <body class="bg-grid relative min-h-screen overflow-x-hidden text-gray-300">
+  <body class="bg-grid relative min-h-screen flex flex-col overflow-x-hidden text-gray-300">
     <div aria-hidden="true" class="fixed pointer-events-none rounded-full filter blur-3xl opacity-50 bg-blue-500 bg-opacity-25 w-96 h-96 top-28 -left-32"></div>
     <div aria-hidden="true" class="fixed pointer-events-none rounded-full filter blur-3xl opacity-50 bg-green-300 bg-opacity-20 w-80 h-80 top-40 -right-20"></div>
 
     <div id="cookie-banner" class="relative z-50 border-b border-blue-300 border-opacity-20 bg-gray-900">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-col md:flex-row md:items-center justify-between gap-3">
-        <p class="text-sm text-gray-300">Sivusto haluaa käyttää evästeitä analytiikkaan. Hyväksytkö evästeiden käytön?</p>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 sm:gap-4">
+        <p class="text-xs sm:text-sm text-gray-300">Sivusto haluaa käyttää evästeitä analytiikkaan. Hyväksytkö evästeiden käytön?</p>
         <div class="flex gap-2 flex-shrink-0">
-          <button id="cookie-accept" class="inline-flex items-center justify-center h-9 px-5 text-sm rounded-full font-bold text-gray-900 bg-gradient-to-br from-blue-300 to-green-300 shadow-lg transition duration-200 transform hover:-translate-y-1">Hyväksy</button>
-          <button id="cookie-decline" class="inline-flex items-center justify-center h-9 px-5 text-sm rounded-full font-bold text-white border border-blue-300 border-opacity-30 bg-white bg-opacity-5 transition duration-200 transform hover:-translate-y-1 hover:bg-opacity-10">Hylkää</button>
+          <button id="cookie-accept" class="inline-flex items-center justify-center h-9 px-5 text-sm rounded-full font-bold text-gray-900 bg-gradient-to-br from-blue-300 to-green-300 shadow-lg transition duration-200 transform hover:-translate-y-0.5 hover:shadow-xl">Hyväksy</button>
+          <button id="cookie-decline" class="inline-flex items-center justify-center h-9 px-5 text-sm rounded-full font-bold text-white border border-blue-300 border-opacity-30 bg-white bg-opacity-5 transition duration-200 transform hover:-translate-y-0.5 hover:bg-opacity-10 hover:border-opacity-50">Hylkää</button>
         </div>
       </div>
     </div>
 
     <header class="sticky top-0 z-40 border-b border-blue-300 border-opacity-10 bg-gray-900 bg-opacity-70 backdrop-filter backdrop-blur-xl">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-4">
-        <a href="/" id="lumitum-logo" class="flex items-center gap-3 text-white" aria-label="Lumitum etusivu">
-          <svg class="h-9 w-9 sm:h-10 sm:w-10" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254"><path d="M 606.500 220.649 C 604.850 220.842, 599.225 221.478, 594 222.062 C 542.631 227.812, 490.741 249.736, 449 283.325 C 431.085 297.741, 410.154 320.117, 396.010 339.973 C 370.534 375.738, 352.786 421.145, 347.925 463 C 347.254 468.775, 346.320 473.998, 345.849 474.607 C 345.378 475.215, 341.282 476.017, 336.747 476.388 C 317.159 477.992, 290.554 483.850, 272.475 490.540 C 226.100 507.701, 185.156 538.430, 155.182 578.571 C 125.150 618.790, 108.359 661.315, 102.959 710.830 C 101.047 728.358, 102.188 760.880, 105.350 779 C 117.784 850.249, 159.895 912.889, 221 951.031 C 244.037 965.410, 274.818 977.565, 301.980 983.009 C 322.122 987.046, 338.244 988.209, 368.500 987.811 C 399.145 987.407, 401.823 986.761, 412.017 977.324 C 436.258 954.881, 426.459 914.865, 394.650 906.395 C 391.011 905.426, 382.812 905.020, 366.711 905.012 C 354.176 905.005, 339.551 904.526, 334.211 903.946 C 261.442 896.050, 203.990 843.867, 188.006 771.150 C 178.187 726.482, 188.167 676.618, 214.881 636.870 C 248.002 587.587, 303.102 558.145, 362.500 557.990 C 380.015 557.945, 389.391 556.511, 397.569 552.628 C 409.865 546.788, 417.678 537.983, 421.977 525.117 C 423.644 520.132, 424.311 514.658, 425.028 500.117 C 426.674 466.703, 432.337 444.110, 446.004 416.432 C 478.063 351.510, 541.726 308.848, 613.698 304.058 C 662.370 300.818, 709.459 315.310, 749.500 345.851 C 758.497 352.714, 777.410 371.441, 784.491 380.500 C 812.566 416.412, 828 460.075, 828 503.587 C 828 510.264, 828.456 518.151, 829.014 521.114 C 831.996 536.955, 845.401 551.271, 861.350 555.647 C 864.491 556.509, 875.667 557.413, 890 557.966 C 919.670 559.110, 930.078 560.848, 950.586 568.087 C 977.220 577.487, 998.810 591.636, 1019.732 613.399 C 1045.903 640.622, 1061.872 673.675, 1067.609 712.500 C 1069.848 727.649, 1069.128 753.398, 1066.057 768 C 1053.698 826.759, 1015.005 873.391, 960.771 894.886 C 950.623 898.908, 940.420 901.628, 927 903.888 C 904.088 907.747, 894.624 913.898, 887.188 929.765 C 884.781 934.900, 884.500 936.651, 884.500 946.500 C 884.500 956.775, 884.708 957.940, 887.665 964.180 C 891.901 973.121, 897.767 979.269, 905.864 983.250 C 912.229 986.380, 912.914 986.498, 924.486 986.458 C 966.589 986.310, 1024.890 961.794, 1064.894 927.414 C 1093.587 902.755, 1119.133 866.997, 1132.859 832.280 C 1146.138 798.692, 1151 772.883, 1151 735.976 C 1151 695.389, 1143.812 662.318, 1127.206 626.500 C 1096.664 560.622, 1041.405 510.580, 974.380 488.102 C 957.861 482.562, 935.604 477.763, 918.670 476.089 C 912.713 475.500, 907.471 474.791, 907.022 474.513 C 906.572 474.235, 905.894 470.744, 905.516 466.754 C 904.350 454.452, 899.141 429.701, 894.893 416.282 C 873.438 348.496, 827.366 291.987, 764.346 256.163 C 723.061 232.694, 672.881 219.698, 625.293 220.150 C 616.607 220.232, 608.150 220.457, 606.500 220.649 M 526.398 519.889 C 509.704 524.669, 496.093 539.341, 493.005 555.886 C 492.354 559.378, 492 629.385, 492 754.926 C 492 925.684, 492.181 949.276, 493.533 954.465 C 497.034 967.905, 505.565 978.215, 518.448 984.576 L 526.395 988.500 665.883 988.767 C 791.218 989.007, 805.935 988.872, 810.935 987.436 C 826.624 982.929, 839.288 968.042, 842.277 950.594 C 845.272 933.111, 836.171 913.480, 820.786 904.235 C 810.320 897.945, 812.110 898.037, 699 898.014 C 599.182 897.993, 596.416 897.942, 593.304 896.044 C 591.547 894.972, 589.297 892.856, 588.304 891.342 C 586.588 888.724, 586.475 880.372, 586 721.044 L 585.500 553.500 583.334 548.219 C 578.298 535.938, 570.891 527.932, 559.643 522.611 C 549.200 517.670, 537.496 516.712, 526.398 519.889" stroke="none" fill="currentColor" fill-rule="evenodd"/></svg>
-          <span class="font-display font-bold uppercase tracking-widest text-lg">Lumitum</span>
+        <a href="/" id="lumitum-logo" class="flex items-center gap-2 sm:gap-3 text-white flex-shrink-0" aria-label="Lumitum etusivu">
+          <svg class="h-8 w-8 sm:h-10 sm:w-10" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254"><path d="M 606.500 220.649 C 604.850 220.842, 599.225 221.478, 594 222.062 C 542.631 227.812, 490.741 249.736, 449 283.325 C 431.085 297.741, 410.154 320.117, 396.010 339.973 C 370.534 375.738, 352.786 421.145, 347.925 463 C 347.254 468.775, 346.320 473.998, 345.849 474.607 C 345.378 475.215, 341.282 476.017, 336.747 476.388 C 317.159 477.992, 290.554 483.850, 272.475 490.540 C 226.100 507.701, 185.156 538.430, 155.182 578.571 C 125.150 618.790, 108.359 661.315, 102.959 710.830 C 101.047 728.358, 102.188 760.880, 105.350 779 C 117.784 850.249, 159.895 912.889, 221 951.031 C 244.037 965.410, 274.818 977.565, 301.980 983.009 C 322.122 987.046, 338.244 988.209, 368.500 987.811 C 399.145 987.407, 401.823 986.761, 412.017 977.324 C 436.258 954.881, 426.459 914.865, 394.650 906.395 C 391.011 905.426, 382.812 905.020, 366.711 905.012 C 354.176 905.005, 339.551 904.526, 334.211 903.946 C 261.442 896.050, 203.990 843.867, 188.006 771.150 C 178.187 726.482, 188.167 676.618, 214.881 636.870 C 248.002 587.587, 303.102 558.145, 362.500 557.990 C 380.015 557.945, 389.391 556.511, 397.569 552.628 C 409.865 546.788, 417.678 537.983, 421.977 525.117 C 423.644 520.132, 424.311 514.658, 425.028 500.117 C 426.674 466.703, 432.337 444.110, 446.004 416.432 C 478.063 351.510, 541.726 308.848, 613.698 304.058 C 662.370 300.818, 709.459 315.310, 749.500 345.851 C 758.497 352.714, 777.410 371.441, 784.491 380.500 C 812.566 416.412, 828 460.075, 828 503.587 C 828 510.264, 828.456 518.151, 829.014 521.114 C 831.996 536.955, 845.401 551.271, 861.350 555.647 C 864.491 556.509, 875.667 557.413, 890 557.966 C 919.670 559.110, 930.078 560.848, 950.586 568.087 C 977.220 577.487, 998.810 591.636, 1019.732 613.399 C 1045.903 640.622, 1061.872 673.675, 1067.609 712.500 C 1069.848 727.649, 1069.128 753.398, 1066.057 768 C 1053.698 826.759, 1015.005 873.391, 960.771 894.886 C 950.623 898.908, 940.420 901.628, 927 903.888 C 904.088 907.747, 894.624 913.898, 887.188 929.765 C 884.781 934.900, 884.500 936.651, 884.500 946.500 C 884.500 956.775, 884.708 957.940, 887.665 964.180 C 891.901 973.121, 897.767 979.269, 905.864 983.250 C 912.229 986.380, 912.914 986.498, 924.486 986.458 C 966.589 986.310, 1024.890 961.794, 1064.894 927.414 C 1093.587 902.755, 1119.133 866.997, 1132.859 832.280 C 1146.138 798.692, 1151 772.883, 1151 735.976 C 1151 695.389, 1143.812 662.318, 1127.206 626.500 C 1096.664 560.622, 1041.405 510.580, 974.380 488.102 C 957.861 482.562, 935.604 477.763, 918.670 476.089 C 912.713 475.500, 907.471 474.791, 907.022 474.513 C 906.572 474.235, 905.894 470.744, 905.516 466.754 C 904.350 454.452, 899.141 429.701, 894.893 416.282 C 873.438 348.496, 827.366 291.987, 764.346 256.163 C 723.061 232.694, 672.881 219.698, 625.293 220.150 C 616.607 220.232, 608.150 220.457, 606.500 220.649 M 526.398 519.889 C 509.704 524.669, 496.093 539.341, 493.005 555.886 C 492.354 559.378, 492 629.385, 492 754.926 C 492 925.684, 492.181 949.276, 493.533 954.465 C 497.034 967.905, 505.565 978.215, 518.448 984.576 L 526.395 988.500 665.883 988.767 C 791.218 989.007, 805.935 988.872, 810.935 987.436 C 826.624 982.929, 839.288 968.042, 842.277 950.594 C 845.272 933.111, 836.171 913.480, 820.786 904.235 C 810.320 897.945, 812.110 898.037, 699 898.014 C 599.182 897.993, 596.416 897.942, 593.304 896.044 C 591.547 894.972, 589.297 892.856, 588.304 891.342 C 586.588 888.724, 586.475 880.372, 586 721.044 L 585.500 553.500 583.334 548.219 C 578.298 535.938, 570.891 527.932, 559.643 522.611 C 549.200 517.670, 537.496 516.712, 526.398 519.889" stroke="none" fill="currentColor" fill-rule="evenodd"/></svg>
+          <span class="font-display font-bold uppercase tracking-widest text-base sm:text-lg">Lumitum</span>
         </a>
         <nav aria-label="Päävalikko">
-          <ul class="flex items-center gap-1 text-sm font-semibold">
-            <li class="hidden sm:block"><a href="/" class="block px-4 py-2 rounded-full bg-white bg-opacity-10 text-white" aria-current="page">Etusivu</a></li>
-            <li><a href="/konsultointi" class="block px-4 py-2 rounded-full text-gray-400 hover:text-white hover:bg-white hover:bg-opacity-5">Konsultointi</a></li>
+          <ul class="flex items-center gap-0.5 sm:gap-1 text-sm font-semibold">
+            <li><a href="/" class="block px-3 sm:px-4 py-2 rounded-full bg-white bg-opacity-10 text-white" aria-current="page">Etusivu</a></li>
+            <li><a href="/konsultointi" class="block px-3 sm:px-4 py-2 rounded-full text-gray-400 hover:text-white hover:bg-white hover:bg-opacity-5">Konsultointi</a></li>
             <li class="hidden md:block ml-2"><a href="#contact" class="block px-4 py-2 rounded-full border border-blue-300 border-opacity-30 text-white hover:bg-white hover:bg-opacity-5">Ota yhteyttä</a></li>
           </ul>
         </nav>
       </div>
     </header>
 
-    <main id="page-content" class="relative max-w-6xl mx-auto px-4 sm:px-6">
-      <section id="hero" class="pt-20 sm:pt-28 pb-20 text-center">
+    <main id="page-content" class="relative flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6">
+      <section id="hero" class="pt-16 sm:pt-28 pb-8 sm:pb-12 text-center">
         <p class="text-xs font-bold uppercase tracking-widest text-blue-300 mb-4">Täältä saat</p>
         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight text-white mb-6">
           Tarkkaa koodia <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-green-300">— kokemuksella.</span>
         </h1>
-        <p class="max-w-2xl mx-auto text-lg leading-relaxed text-gray-400 mb-10">
+        <p class="max-w-2xl mx-auto text-base sm:text-lg leading-relaxed text-gray-400 mb-8 sm:mb-10">
           Lumitum suunnittelee ja toteuttaa ohjelmistoratkaisuja, joissa yhdistyvät <strong class="text-gray-100">selkeä rakenne</strong>, korkea <strong class="text-gray-100">suorituskyky</strong> ja helppo <strong class="text-gray-100">ylläpidettävyys</strong>.
           Mukana projektissasi alusta lähtien — tai tarkkaa <a href="/konsultointi" class="text-blue-300 hover:text-white underline">asiantuntija-apua</a> juuri sinne, missä sitä eniten tarvitaan!
         </p>
         <div class="flex flex-wrap justify-center gap-3">
-          <a href="#contact" class="inline-flex items-center justify-center h-12 px-6 rounded-full font-bold text-gray-900 bg-gradient-to-br from-blue-300 to-green-300 shadow-lg transition duration-200 transform hover:-translate-y-1">Ota yhteyttä</a>
-          <a href="/konsultointi" class="inline-flex items-center justify-center h-12 px-6 rounded-full font-bold text-white border border-blue-300 border-opacity-30 bg-white bg-opacity-5 transition duration-200 transform hover:-translate-y-1 hover:bg-opacity-10">Konsultointi</a>
+          <a href="#contact" class="inline-flex items-center justify-center h-12 px-6 rounded-full font-bold text-gray-900 bg-gradient-to-br from-blue-300 to-green-300 shadow-lg transition duration-200 transform hover:-translate-y-0.5 hover:shadow-xl">Ota yhteyttä</a>
+          <a href="/konsultointi" class="inline-flex items-center justify-center h-12 px-6 rounded-full font-bold text-white border border-blue-300 border-opacity-30 bg-white bg-opacity-5 transition duration-200 transform hover:-translate-y-0.5 hover:bg-opacity-10 hover:border-opacity-50">Konsultointi</a>
         </div>
       </section>
 
-      <section id="osaaminen" class="py-16">
+      <section id="osaaminen" class="py-16 sm:py-20">
         <div class="max-w-3xl mb-8">
           <p class="text-xs font-bold uppercase tracking-widest text-blue-300 mb-4">Osaaminen</p>
           <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-3">Kehitystyöt vankalla kokemuksella<span class="text-green-300">.</span></h2>
           <p class="text-gray-400 leading-relaxed">Laravel-sovelluksista teemoihin, moduuleihin ja pilviympäristöihin — asennukset, ylläpito ja jatkokehitys samasta paikasta.</p>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          <article class="p-6 sm:p-8 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:border-opacity-40">
-            <span class="inline-flex px-3 py-1 rounded-full border border-white border-opacity-10 bg-white bg-opacity-5 text-blue-300 text-xs font-semibold uppercase tracking-wider mb-5">CMS</span>
-            <h3 class="text-2xl font-bold text-white mb-2">Drupal</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
+          <article class="p-5 sm:p-8 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:border-opacity-40 hover:bg-opacity-80 hover:shadow-xl">
+            <span class="inline-flex px-3 py-1 rounded-full border border-white border-opacity-10 bg-white bg-opacity-5 text-blue-300 text-xs font-semibold uppercase tracking-wider mb-4 sm:mb-5">CMS</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-white mb-2">Drupal</h3>
             <p class="text-gray-400 leading-relaxed">Teemojen ja moduulien kehitys sekä asennukset ja ylläpito.</p>
           </article>
-          <article class="p-6 sm:p-8 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:border-opacity-40">
-            <span class="inline-flex px-3 py-1 rounded-full border border-white border-opacity-10 bg-white bg-opacity-5 text-blue-300 text-xs font-semibold uppercase tracking-wider mb-5">CMS</span>
-            <h3 class="text-2xl font-bold text-white mb-2">WordPress</h3>
+          <article class="p-5 sm:p-8 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:border-opacity-40 hover:bg-opacity-80 hover:shadow-xl">
+            <span class="inline-flex px-3 py-1 rounded-full border border-white border-opacity-10 bg-white bg-opacity-5 text-blue-300 text-xs font-semibold uppercase tracking-wider mb-4 sm:mb-5">CMS</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-white mb-2">WordPress</h3>
             <p class="text-gray-400 leading-relaxed">Teemojen ja pluginien kehitys sekä asennukset ja ylläpito.</p>
           </article>
-          <article class="p-6 sm:p-8 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:border-opacity-40">
-            <span class="inline-flex px-3 py-1 rounded-full border border-white border-opacity-10 bg-white bg-opacity-5 text-blue-300 text-xs font-semibold uppercase tracking-wider mb-5">PHP</span>
-            <h3 class="text-2xl font-bold text-white mb-2">Laravel</h3>
+          <article class="p-5 sm:p-8 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:border-opacity-40 hover:bg-opacity-80 hover:shadow-xl">
+            <span class="inline-flex px-3 py-1 rounded-full border border-white border-opacity-10 bg-white bg-opacity-5 text-blue-300 text-xs font-semibold uppercase tracking-wider mb-4 sm:mb-5">PHP</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-white mb-2">Laravel</h3>
             <p class="text-gray-400 leading-relaxed">Kehitystyöt vankalla kokemuksella!</p>
           </article>
-          <article class="p-6 sm:p-8 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:border-opacity-40">
-            <span class="inline-flex px-3 py-1 rounded-full border border-white border-opacity-10 bg-white bg-opacity-5 text-blue-300 text-xs font-semibold uppercase tracking-wider mb-5">Pilvi</span>
-            <h3 class="text-2xl font-bold text-white mb-2">Google Cloud</h3>
+          <article class="p-5 sm:p-8 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:border-opacity-40 hover:bg-opacity-80 hover:shadow-xl">
+            <span class="inline-flex px-3 py-1 rounded-full border border-white border-opacity-10 bg-white bg-opacity-5 text-blue-300 text-xs font-semibold uppercase tracking-wider mb-4 sm:mb-5">Pilvi</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-white mb-2">Google Cloud</h3>
             <p class="text-gray-400 leading-relaxed">Ympäristöjen määrittely ja toteutus!</p>
           </article>
-          <article class="p-6 sm:p-8 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:border-opacity-40">
-            <span class="inline-flex px-3 py-1 rounded-full border border-white border-opacity-10 bg-white bg-opacity-5 text-blue-300 text-xs font-semibold uppercase tracking-wider mb-5">Backend</span>
-            <h3 class="text-2xl font-bold text-white mb-2">Node.js</h3>
+          <article class="p-5 sm:p-8 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:border-opacity-40 hover:bg-opacity-80 hover:shadow-xl">
+            <span class="inline-flex px-3 py-1 rounded-full border border-white border-opacity-10 bg-white bg-opacity-5 text-blue-300 text-xs font-semibold uppercase tracking-wider mb-4 sm:mb-5">Backend</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-white mb-2">Node.js</h3>
             <p class="text-gray-400 leading-relaxed">Kehitystyöt vankalla kokemuksella!</p>
           </article>
-          <article class="p-6 sm:p-8 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:border-opacity-40">
-            <span class="inline-flex px-3 py-1 rounded-full border border-white border-opacity-10 bg-white bg-opacity-5 text-blue-300 text-xs font-semibold uppercase tracking-wider mb-5">Frontend</span>
-            <h3 class="text-2xl font-bold text-white mb-2">React</h3>
+          <article class="p-5 sm:p-8 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl transition duration-300 transform hover:-translate-y-1 hover:border-opacity-40 hover:bg-opacity-80 hover:shadow-xl">
+            <span class="inline-flex px-3 py-1 rounded-full border border-white border-opacity-10 bg-white bg-opacity-5 text-blue-300 text-xs font-semibold uppercase tracking-wider mb-4 sm:mb-5">Frontend</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-white mb-2">React</h3>
             <p class="text-gray-400 leading-relaxed">Kehitystyöt vankalla kokemuksella!</p>
           </article>
         </div>
       </section>
     </main>
 
-    <footer id="page-footer" class="relative mt-8 border-t border-blue-300 border-opacity-10 bg-gray-900 bg-opacity-50">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <footer id="page-footer" class="relative border-t border-blue-300 border-opacity-10 bg-gray-900 bg-opacity-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-20">
         <section id="contact" class="grid grid-cols-1 lg:grid-cols-2 gap-4">
-          <div class="p-8 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl">
+          <div class="p-5 sm:p-10 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl">
             <p class="text-xs font-bold uppercase tracking-widest text-blue-300 mb-4">Ota yhteyttä</p>
             <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-3">Kerro projektistasi<span class="text-green-300">.</span></h2>
             <p class="text-gray-400 leading-relaxed mb-8">Uusi projekti, jatkokehitystä tai asiantuntija-apua juuri sinne, missä sitä eniten tarvitaan — laita viesti, niin palataan asiaan.</p>
@@ -121,22 +121,26 @@
               </ul>
             </div>
           </div>
-          <form action="#" id="contact-form" class="p-8 flex flex-col gap-4 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl">
-            <label for="title" class="sr-only">Otsikko</label>
-            <input type="text" name="title" id="title" placeholder="Otsikko" class="block w-full px-4 py-3 rounded-2xl border border-blue-300 border-opacity-20 bg-white bg-opacity-5 text-gray-100 placeholder-gray-500 focus:outline-none focus:border-opacity-60" />
-            <label for="message" class="sr-only">Viesti</label>
-            <textarea name="message" id="message" placeholder="Viesti" rows="6" class="block w-full px-4 py-3 rounded-2xl border border-blue-300 border-opacity-20 bg-white bg-opacity-5 text-gray-100 placeholder-gray-500 focus:outline-none focus:border-opacity-60 flex-1 resize-none"></textarea>
+          <form action="#" id="contact-form" class="p-5 sm:p-10 flex flex-col gap-4 sm:gap-5 rounded-3xl border border-blue-300 border-opacity-20 bg-gray-900 bg-opacity-60 shadow-2xl">
             <div>
-              <input type="submit" value="Lähetä tästä" class="inline-flex items-center justify-center h-12 px-6 rounded-full font-bold text-gray-900 bg-gradient-to-br from-blue-300 to-green-300 shadow-lg transition duration-200 transform hover:-translate-y-1 cursor-pointer" />
+              <label for="title" class="block mb-2 text-xs font-semibold uppercase tracking-wider text-gray-400">Otsikko</label>
+              <input type="text" name="title" id="title" placeholder="Mistä on kyse?" class="block w-full px-4 py-3 sm:px-5 sm:py-3.5 rounded-xl border border-white border-opacity-10 bg-gray-900 bg-opacity-70 text-gray-100 placeholder-gray-600 transition duration-200 hover:border-opacity-20 focus:outline-none focus:border-blue-300 focus:border-opacity-60 focus:ring-4 focus:ring-blue-300 focus:ring-opacity-10" />
+            </div>
+            <div class="flex-1 flex flex-col">
+              <label for="message" class="block mb-2 text-xs font-semibold uppercase tracking-wider text-gray-400">Viesti</label>
+              <textarea name="message" id="message" placeholder="Kerro lyhyesti projektistasi tai tarpeestasi…" rows="5" class="block w-full px-4 py-3 sm:px-5 sm:py-3.5 rounded-xl border border-white border-opacity-10 bg-gray-900 bg-opacity-70 text-gray-100 placeholder-gray-600 transition duration-200 hover:border-opacity-20 focus:outline-none focus:border-blue-300 focus:border-opacity-60 focus:ring-4 focus:ring-blue-300 focus:ring-opacity-10 flex-1 resize-none leading-relaxed"></textarea>
+            </div>
+            <div class="pt-1">
+              <input type="submit" value="Lähetä tästä" class="inline-flex items-center justify-center h-12 px-6 rounded-full font-bold text-gray-900 bg-gradient-to-br from-blue-300 to-green-300 shadow-lg transition duration-200 transform hover:-translate-y-0.5 hover:shadow-xl w-full sm:w-auto cursor-pointer" />
             </div>
           </form>
         </section>
-        <div id="copyright" class="mt-12 pt-8 border-t border-blue-300 border-opacity-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-sm text-gray-500">
+        <div id="copyright" class="mt-10 sm:mt-12 pt-8 border-t border-blue-300 border-opacity-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-sm text-gray-500">
           <a href="/" class="flex items-center gap-2 text-gray-300 hover:text-white">
             <svg class="h-6 w-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254"><path d="M 606.500 220.649 C 604.850 220.842, 599.225 221.478, 594 222.062 C 542.631 227.812, 490.741 249.736, 449 283.325 C 431.085 297.741, 410.154 320.117, 396.010 339.973 C 370.534 375.738, 352.786 421.145, 347.925 463 C 347.254 468.775, 346.320 473.998, 345.849 474.607 C 345.378 475.215, 341.282 476.017, 336.747 476.388 C 317.159 477.992, 290.554 483.850, 272.475 490.540 C 226.100 507.701, 185.156 538.430, 155.182 578.571 C 125.150 618.790, 108.359 661.315, 102.959 710.830 C 101.047 728.358, 102.188 760.880, 105.350 779 C 117.784 850.249, 159.895 912.889, 221 951.031 C 244.037 965.410, 274.818 977.565, 301.980 983.009 C 322.122 987.046, 338.244 988.209, 368.500 987.811 C 399.145 987.407, 401.823 986.761, 412.017 977.324 C 436.258 954.881, 426.459 914.865, 394.650 906.395 C 391.011 905.426, 382.812 905.020, 366.711 905.012 C 354.176 905.005, 339.551 904.526, 334.211 903.946 C 261.442 896.050, 203.990 843.867, 188.006 771.150 C 178.187 726.482, 188.167 676.618, 214.881 636.870 C 248.002 587.587, 303.102 558.145, 362.500 557.990 C 380.015 557.945, 389.391 556.511, 397.569 552.628 C 409.865 546.788, 417.678 537.983, 421.977 525.117 C 423.644 520.132, 424.311 514.658, 425.028 500.117 C 426.674 466.703, 432.337 444.110, 446.004 416.432 C 478.063 351.510, 541.726 308.848, 613.698 304.058 C 662.370 300.818, 709.459 315.310, 749.500 345.851 C 758.497 352.714, 777.410 371.441, 784.491 380.500 C 812.566 416.412, 828 460.075, 828 503.587 C 828 510.264, 828.456 518.151, 829.014 521.114 C 831.996 536.955, 845.401 551.271, 861.350 555.647 C 864.491 556.509, 875.667 557.413, 890 557.966 C 919.670 559.110, 930.078 560.848, 950.586 568.087 C 977.220 577.487, 998.810 591.636, 1019.732 613.399 C 1045.903 640.622, 1061.872 673.675, 1067.609 712.500 C 1069.848 727.649, 1069.128 753.398, 1066.057 768 C 1053.698 826.759, 1015.005 873.391, 960.771 894.886 C 950.623 898.908, 940.420 901.628, 927 903.888 C 904.088 907.747, 894.624 913.898, 887.188 929.765 C 884.781 934.900, 884.500 936.651, 884.500 946.500 C 884.500 956.775, 884.708 957.940, 887.665 964.180 C 891.901 973.121, 897.767 979.269, 905.864 983.250 C 912.229 986.380, 912.914 986.498, 924.486 986.458 C 966.589 986.310, 1024.890 961.794, 1064.894 927.414 C 1093.587 902.755, 1119.133 866.997, 1132.859 832.280 C 1146.138 798.692, 1151 772.883, 1151 735.976 C 1151 695.389, 1143.812 662.318, 1127.206 626.500 C 1096.664 560.622, 1041.405 510.580, 974.380 488.102 C 957.861 482.562, 935.604 477.763, 918.670 476.089 C 912.713 475.500, 907.471 474.791, 907.022 474.513 C 906.572 474.235, 905.894 470.744, 905.516 466.754 C 904.350 454.452, 899.141 429.701, 894.893 416.282 C 873.438 348.496, 827.366 291.987, 764.346 256.163 C 723.061 232.694, 672.881 219.698, 625.293 220.150 C 616.607 220.232, 608.150 220.457, 606.500 220.649 M 526.398 519.889 C 509.704 524.669, 496.093 539.341, 493.005 555.886 C 492.354 559.378, 492 629.385, 492 754.926 C 492 925.684, 492.181 949.276, 493.533 954.465 C 497.034 967.905, 505.565 978.215, 518.448 984.576 L 526.395 988.500 665.883 988.767 C 791.218 989.007, 805.935 988.872, 810.935 987.436 C 826.624 982.929, 839.288 968.042, 842.277 950.594 C 845.272 933.111, 836.171 913.480, 820.786 904.235 C 810.320 897.945, 812.110 898.037, 699 898.014 C 599.182 897.993, 596.416 897.942, 593.304 896.044 C 591.547 894.972, 589.297 892.856, 588.304 891.342 C 586.588 888.724, 586.475 880.372, 586 721.044 L 585.500 553.500 583.334 548.219 C 578.298 535.938, 570.891 527.932, 559.643 522.611 C 549.200 517.670, 537.496 516.712, 526.398 519.889" stroke="none" fill="currentColor" fill-rule="evenodd"/></svg>
             <span class="font-display font-bold uppercase tracking-widest">Lumitum</span>
           </a>
-          <ul class="flex flex-wrap gap-x-6 gap-y-1">
+          <ul class="flex flex-col sm:flex-row sm:flex-wrap gap-x-6 gap-y-1">
             <li>Lumitum Oy © <span id="footer-year">2024</span></li>
             <li>Y-tunnus: 3126163-3</li>
             <li>Perustettu: 03/2020</li>
